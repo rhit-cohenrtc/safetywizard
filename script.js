@@ -16,8 +16,8 @@ class PageHeader extends HTMLElement {
              <!-- The above two lines are the jump code -->
                 |
             
-             <div id="main.container1"></div>
-             <a href="#main.container1">Lighting Portfolio</a>
+             <div id="h2"></div>
+             <a href="#h2">Lighting Portfolio</a>
 
                 |
              <a 
