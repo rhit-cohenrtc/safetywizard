@@ -18,20 +18,20 @@ body {
 main.container {
     text-align: left;
     vertical-align: middle;
-    padding: 1rem;
+    padding: 2rem;
     max-width: 1000px;
     width: 95%;
     background: rgba(255, 255, 255, 0.05);
     border-radius: 16px;
     box-shadow: 0 20px 40px rgba(0,0,0,0.4);
     backdrop-filter: blur(6px);
-    margin-top: 1rem; /* optional spacing from top */
+    margin-top: orem; /* optional spacing from top */
 }
 
 main.container1 {
     text-align: left;
     vertical-align: middle;
-    padding: 1rem;
+    padding: 2rem;
     max-width: 1100px;
     width: 95%;
     background: rgba(255, 255, 255, 0.05);
@@ -39,7 +39,7 @@ main.container1 {
     box-shadow: 0 20px 40px rgba(0,0,0,0.4);
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
-    margin-top: 1rem; /* optional spacing from top */
+    margin-top: 0rem; /* optional spacing from top */
 }
 
 h1 {
