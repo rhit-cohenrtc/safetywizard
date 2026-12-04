@@ -28,6 +28,20 @@ main.container {
     margin-top: 2rem; /* optional spacing from top */
 }
 
+main.container1 {
+    text-align: left;
+    vertical-align: middle;
+    padding: 2rem;
+    max-width: 1000px;
+    width: 95%;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    margin-top: 2rem; /* optional spacing from top */
+}
+
 h1 {
     margin-bottom: 0.25rem;
     font-size: 2.2rem;

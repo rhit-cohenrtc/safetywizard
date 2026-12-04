@@ -15,13 +15,10 @@ class PageHeader extends HTMLElement {
             <a href="#main.container">Bio</a>
                 <!-- The above two lines are the jump code -->
             |
-             <a 
-                href="https://notasouleatercf98a585ab.wordpress.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Lighting Portfolio
-            </a>
+            
+            <div id="main.container1"></div>
+            <a href="#main.container">Lighting Portfolio</a>
+
                 |
             </a>
              <a 
