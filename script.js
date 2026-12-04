@@ -27,7 +27,7 @@ class PageHeader extends HTMLElement {
             >
                 Scripts
             </a>
-                | This is a test header and can be ignored
+                | This is a test header ignore
             
         </header>
     `;
