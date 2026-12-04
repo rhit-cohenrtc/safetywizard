@@ -25,7 +25,7 @@ main.container {
     border-radius: 16px;
     box-shadow: 0 20px 40px rgba(0,0,0,0.4);
     backdrop-filter: blur(6px);
-    margin-top: 2rem; /* optional spacing from top */
+    margin-top: 1rem; /* optional spacing from top */
 }
 
 main.container1 {
@@ -39,7 +39,7 @@ main.container1 {
     box-shadow: 0 20px 40px rgba(0,0,0,0.4);
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
-    margin-top: 2rem; /* optional spacing from top */
+    margin-top: 1rem; /* optional spacing from top */
 }
 
 h1 {
