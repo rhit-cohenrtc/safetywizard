@@ -12,7 +12,7 @@ class PageHeader extends HTMLElement {
     this.innerHTML = `
         <header class="site-header">
              <a id="h3" href="#main.container">Bio</a>
-             <!-- The above 2 lines are the jump code -->
+             <!-- The above line is the jump code -->
                 |
              <a id="h3" href="#h3">Lighting Portfolio</a>
 
