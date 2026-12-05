@@ -11,12 +11,10 @@ class PageHeader extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
         <header class="site-header">
-             id="main.container"
-             <a href="#main.container">Bio</a>
+             <a id="h3" href="#main.container">Bio</a>
              <!-- The above 2 lines are the jump code -->
                 |
-             id="h3"
-             <a href="#h3">Lighting Portfolio</a>
+             <a id="h3" href="#h3">Lighting Portfolio</a>
 
                 |
              <a 
