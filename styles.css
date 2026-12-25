@@ -163,3 +163,15 @@ page-header {
     padding: 1.5rem 0;
     text-align: center;
 }
+
+.play-link {
+    color: gainsboro;
+}
+
+.play-link:hover{
+    color:aqua;
+}
+
+.play-link:active{
+    color:rgb(135, 220, 220);
+}
